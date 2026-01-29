@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.TaskManagmentApp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="statusBarBackground">@color/primary</item>
+        <item name="statusBarForeground">@color/white</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement" tools:targetApi="35">true</item>
+
+    </style>
+
+    <style name="Theme.TaskManagmentApp" parent="Base.Theme.TaskManagmentApp" />
+</resources>

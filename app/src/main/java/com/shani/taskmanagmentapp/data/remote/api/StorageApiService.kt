@@ -1,0 +1,20 @@
+package com.shani.taskmanagmentapp.data.remote.api
+
+import okhttp3.RequestBody
+import retrofit2.Response
+import retrofit2.http.Body
+import retrofit2.http.Header
+import retrofit2.http.POST
+import retrofit2.http.Path
+
+interface StorageApiService {
+
+    @POST("storage/v1/object/{bucket}/{path}")
+    suspend fun upload(
+        @Path("bucket") bucket: String,
+        @Path(value = "path", encoded = true) path: String,
+        @Body body: RequestBody,
+        @Header("Content-Type") contentType: String,
+        @Header("x-upsert") upsert: String = "true"
+    ): Response<Unit>
+}
